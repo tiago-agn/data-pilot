@@ -8,6 +8,8 @@ O princípio central da arquitetura é determinístico: **o Python calcula todas
 
 Veja a aplicação em funcionamento no vídeo [`demo.webm`](demo.webm), na raiz do repositório (no GitHub, o link abre o arquivo no visualizador; se o navegador não reproduzir, baixe o arquivo).
 
+![Demonstração](./demo.gif)
+
 ## Estrutura do Projeto
 
 ```text
