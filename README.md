@@ -28,8 +28,7 @@ data-pilot/
 │   └── agent.py                      # Camada 4: Function Calling, retry/fallback e execução de tools
 ├── tests/
 │   ├── __init__.py
-│   ├── test_metrics.py               # Testes unitários das métricas
-│   └── test_themes.py                # Testes de contraste das paletas e do CSS dos temas
+│   └── test_metrics.py               # Testes unitários das métricas
 ├── app.py                            # Camada 3: Painel, Chat e Tela de Configurações
 ├── demo.webm                         # Vídeo de demonstração da aplicação
 ├── .env.example
