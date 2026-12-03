@@ -1,0 +1,23 @@
+{
+  "raw_rows": 10075,
+  "clean_rows": 10000,
+  "duplicates_removed": 50,
+  "invalid_dates_removed": 25,
+  "raw_status_found": [
+    "Canceled",
+    "Completed",
+    "cancelado",
+    "canceled",
+    "completed",
+    "concluído",
+    "pending"
+  ],
+  "status_distribution": {
+    "completed": 7065,
+    "canceled": 1605,
+    "pending": 1330
+  },
+  "gross_revenue_all_status": 3582814.81,
+  "completed_revenue": 2544286.61,
+  "non_completed_revenue_diff": 1038528.2
+}
